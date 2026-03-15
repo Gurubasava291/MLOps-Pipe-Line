@@ -1,0 +1,4 @@
+flask
+dvc
+scikit-learn
+pandasgin
